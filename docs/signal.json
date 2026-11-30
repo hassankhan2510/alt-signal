@@ -1,87 +1,86 @@
 {
- "date": "2026-11-28",
+ "date": "2026-11-29",
  "invest_pct": 0,
  "btc_switch": "OFF",
  "alt_switch": "OFF",
- "next_recheck": "2026-11-29",
+ "next_recheck": "2026-12-01",
  "switch": "OFF",
- "btc": 59373.34,
- "btc_ma50": 73879.54,
- "stablecoins_7d_pct": -0.53,
+ "btc": 60013.02,
+ "btc_ma50": 73420.03,
+ "stablecoins_7d_pct": -0.397,
  "size": "half",
  "top5": [
   "SOL",
+  "LINK",
   "MMT",
-  "INJ",
-  "ADA",
-  "DOGE"
+  "DOGE",
+  "TAO"
  ],
  "ranking": {
   "SOL": {
-   "volume share": 0.833,
-   "net buying": 0.867,
+   "volume share": 0.8,
+   "net buying": 0.833,
    "money balance": 0.9,
-   "money score": 0.867
+   "money score": 0.844
+  },
+  "LINK": {
+   "volume share": 0.533,
+   "net buying": 0.867,
+   "money balance": 0.933,
+   "money score": 0.778
   },
   "MMT": {
    "volume share": 0.967,
-   "net buying": 0.7,
-   "money balance": 0.933,
-   "money score": 0.867
-  },
-  "INJ": {
-   "volume share": 0.667,
-   "net buying": 0.8,
-   "money balance": 0.8,
-   "money score": 0.756
-  },
-  "ADA": {
-   "volume share": 0.867,
-   "net buying": 0.5,
-   "money balance": 0.867,
-   "money score": 0.744
-  },
-  "DOGE": {
-   "volume share": 0.467,
-   "net buying": 0.933,
-   "money balance": 0.767,
+   "net buying": 0.233,
+   "money balance": 0.967,
    "money score": 0.722
   },
-  "LINK": {
-   "volume share": 0.5,
-   "net buying": 0.767,
-   "money balance": 0.833,
+  "DOGE": {
+   "volume share": 0.4,
+   "net buying": 0.933,
+   "money balance": 0.8,
+   "money score": 0.711
+  },
+  "TAO": {
+   "volume share": 0.833,
+   "net buying": 0.4,
+   "money balance": 0.867,
    "money score": 0.7
   },
   "WLFI": {
    "volume share": 1.0,
-   "net buying": 0.967,
+   "net buying": 1.0,
    "money balance": 0.033,
-   "money score": 0.667
+   "money score": 0.678
   },
-  "SUI": {
-   "volume share": 0.533,
-   "net buying": 0.9,
-   "money balance": 0.567,
+  "ADA": {
+   "volume share": 0.867,
+   "net buying": 0.367,
+   "money balance": 0.767,
    "money score": 0.667
   },
   "XRP": {
-   "volume share": 0.733,
-   "net buying": 0.6,
-   "money balance": 0.667,
-   "money score": 0.667
+   "volume share": 0.633,
+   "net buying": 0.767,
+   "money balance": 0.567,
+   "money score": 0.656
   },
   "INIT": {
    "volume share": 0.9,
-   "net buying": 0.367,
-   "money balance": 0.6,
-   "money score": 0.622
+   "net buying": 0.567,
+   "money balance": 0.433,
+   "money score": 0.633
+  },
+  "WLD": {
+   "volume share": 0.3,
+   "net buying": 0.9,
+   "money balance": 0.633,
+   "money score": 0.611
   }
  },
  "universe": [
   "AAVE",
   "ADA",
-  "ASTER",
   "AVAX",
   "BNB",
   "CRCLB",
@@ -95,10 +94,11 @@
   "LINK",
   "LTC",
   "MMT",
+  "MSTRB",
+  "MUB",
   "NEAR",
   "PEPE",
   "PUMP",
-  "QNT",
   "SOL",
   "SUI",
   "TAO",
@@ -111,12 +111,18 @@
   "ZEC"
  ],
  "excluded": {
+  "SOXLB": "tokenized stock (name ends in B, weekend moves 23% of weekday)",
   "U": "stablecoin (price barely moves)",
-  "SOXLB": "tokenized stock (name ends in B, weekend moves 22% of weekday)",
-  "NVDAB": "tokenized stock (name ends in B, weekend moves 33% of weekday)"
+  "NVDAB": "tokenized stock (name ends in B, weekend moves 34% of weekday)",
+  "KORUB": "tokenized stock (name ends in B, weekend moves 32% of weekday)",
+  "SKHYB": "tokenized stock (name ends in B, weekend moves 30% of weekday)",
+  "SOXSB": "tokenized stock (name ends in B, weekend moves 19% of weekday)",
+  "SNDKB": "tokenized stock (name ends in B, weekend moves 21% of weekday)",
+  "SPCXB": "tokenized stock (name ends in B, weekend moves 20% of weekday)",
+  "GOOGLB": "tokenized stock (name ends in B, weekend moves 33% of weekday)"
  },
  "model_equity": 1.0,
  "holdings": {},
  "actions_today": [],
- "generated_utc": "2026-11-29 07:41"
+ "generated_utc": "2026-11-30 08:41"
 }
