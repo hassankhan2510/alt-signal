@@ -1,81 +1,81 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "invest_pct": 50,
  "btc_switch": "OFF",
  "alt_switch": "ON",
  "next_recheck": "2026-12-21",
  "switch": "OFF",
- "btc": 47076.66,
- "btc_ma50": 60294.73,
- "stablecoins_7d_pct": -0.153,
+ "btc": 46442.97,
+ "btc_ma50": 59671.95,
+ "stablecoins_7d_pct": -0.74,
  "size": "full",
  "top5": [
   "INIT",
   "EDEN",
-  "ADA",
   "TRX",
-  "WLD"
+  "WLD",
+  "ADA"
  ],
  "ranking": {
   "INIT": {
-   "volume share": 0.967,
-   "net buying": 0.8,
-   "money balance": 0.967,
-   "money score": 0.911
+   "volume share": 1.0,
+   "net buying": 0.867,
+   "money balance": 1.0,
+   "money score": 0.956
   },
   "EDEN": {
-   "volume share": 1.0,
-   "net buying": 0.467,
-   "money balance": 0.833,
-   "money score": 0.767
-  },
-  "ADA": {
-   "volume share": 0.5,
-   "net buying": 0.767,
-   "money balance": 0.9,
-   "money score": 0.722
+   "volume share": 0.967,
+   "net buying": 0.6,
+   "money balance": 0.933,
+   "money score": 0.833
   },
   "TRX": {
-   "volume share": 0.633,
-   "net buying": 0.7,
-   "money balance": 0.8,
-   "money score": 0.711
+   "volume share": 0.6,
+   "net buying": 1.0,
+   "money balance": 0.833,
+   "money score": 0.811
   },
   "WLD": {
    "volume share": 0.933,
-   "net buying": 0.233,
-   "money balance": 0.867,
-   "money score": 0.678
+   "net buying": 0.433,
+   "money balance": 0.8,
+   "money score": 0.722
   },
-  "HYPE": {
-   "volume share": 0.733,
-   "net buying": 1.0,
-   "money balance": 0.267,
-   "money score": 0.667
+  "ADA": {
+   "volume share": 0.567,
+   "net buying": 0.733,
+   "money balance": 0.867,
+   "money score": 0.722
   },
   "TAO": {
-   "volume share": 0.6,
-   "net buying": 0.733,
-   "money balance": 0.667,
-   "money score": 0.667
+   "volume share": 0.7,
+   "net buying": 0.7,
+   "money balance": 0.7,
+   "money score": 0.7
   },
   "MMT": {
    "volume share": 0.9,
-   "net buying": 0.067,
-   "money balance": 1.0,
-   "money score": 0.656
+   "net buying": 0.167,
+   "money balance": 0.967,
+   "money score": 0.678
   },
-  "DOGE": {
-   "volume share": 0.667,
+  "HYPE": {
+   "volume share": 0.633,
    "net buying": 0.967,
-   "money balance": 0.3,
+   "money balance": 0.333,
    "money score": 0.644
   },
-  "AVAX": {
-   "volume share": 0.233,
-   "net buying": 0.867,
-   "money balance": 0.767,
-   "money score": 0.622
+  "ENA": {
+   "volume share": 0.867,
+   "net buying": 0.533,
+   "money balance": 0.533,
+   "money score": 0.644
+  },
+  "PUMP": {
+   "volume share": 0.667,
+   "net buying": 0.567,
+   "money balance": 0.667,
+   "money score": 0.633
   }
  },
  "universe": [
@@ -84,16 +84,18 @@
   "ALGO",
   "AVAX",
   "BNB",
+  "CRCLB",
   "DOGE",
   "EDEN",
   "ENA",
   "ETH",
   "HYPE",
   "INIT",
-  "INJ",
   "LINK",
   "LTC",
   "MMT",
+  "MSTRB",
+  "MUB",
   "NEAR",
   "PEPE",
   "PUMP",
@@ -105,61 +107,54 @@
   "TRX",
   "UNI",
   "WLD",
-  "WLFI",
-  "XLM",
   "XRP",
   "ZEC"
  ],
  "excluded": {
   "U": "stablecoin (price barely moves)",
-  "RWUSD": "stablecoin (price barely moves)",
-  "NVDAB": "tokenized stock (name ends in B, weekend moves 34% of weekday)",
-  "SOXLB": "tokenized stock (name ends in B, weekend moves 21% of weekday)"
+  "SOXLB": "tokenized stock (name ends in B, weekend moves 20% of weekday)",
+  "NVDAB": "tokenized stock (name ends in B, weekend moves 31% of weekday)",
+  "GOOGLB": "tokenized stock (name ends in B, weekend moves 31% of weekday)",
+  "SOXSB": "tokenized stock (name ends in B, weekend moves 16% of weekday)"
  },
- "model_equity": 0.9995,
+ "model_equity": 0.996,
  "holdings": {
   "INIT": {
    "entry": 0.28097,
-   "last": 0.28097,
-   "value": 0.0999,
+   "last": 0.33554,
+   "value": 0.11930258034665624,
    "date": "2026-12-19",
-   "days": 0
+   "days": 1
   },
   "EDEN": {
    "entry": 0.07524,
-   "last": 0.07524,
-   "value": 0.0999,
+   "last": 0.0648,
+   "value": 0.08603827751196172,
    "date": "2026-12-19",
-   "days": 0
+   "days": 1
   },
   "ADA": {
    "entry": 0.1336,
-   "last": 0.1336,
-   "value": 0.0999,
+   "last": 0.1325,
+   "value": 0.09907747005988025,
    "date": "2026-12-19",
-   "days": 0
+   "days": 1
   },
   "TRX": {
    "entry": 0.2833,
-   "last": 0.2833,
-   "value": 0.0999,
+   "last": 0.2802,
+   "value": 0.09880684786445465,
    "date": "2026-12-19",
-   "days": 0
+   "days": 1
   },
   "WLD": {
    "entry": 0.2624,
-   "last": 0.2624,
-   "value": 0.0999,
+   "last": 0.2436,
+   "value": 0.09274253048780488,
    "date": "2026-12-19",
-   "days": 0
+   "days": 1
   }
  },
- "actions_today": [
-  "BUY INIT at 0.28097",
-  "BUY EDEN at 0.07524",
-  "BUY ADA at 0.1336",
-  "BUY TRX at 0.2833",
-  "BUY WLD at 0.2624"
- ],
- "generated_utc": "2026-12-20 05:18"
+ "actions_today": [],
+ "generated_utc": "2026-12-21 05:53"
 }
